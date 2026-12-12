@@ -20,13 +20,13 @@ The objective of this project is to develop an interactive Business Intelligence
 
 
 ### Dashboard Overview
-!(https://drive.google.com/file/d/1MIS2gFnH8Ow3N9POwrSwAlLwIsjf9hsd/view?usp=sharing)
+![Dashboard Overview](dashboard-overview.png)
 
 ### Order Analysis
-![Sales Performance](order-analysis.png)
+![Oder Analysis](order-analysis.png)
 
 ### Sales Performance Analysis
-![Geographic Analysis](Screenshots/geographic-analysis.png)
+![Sales Performance Analysis](sales-performance.png)
 
 ## 🔍 Key Business Insights
 
