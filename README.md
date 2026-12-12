@@ -23,7 +23,7 @@ The objective of this project is to develop an interactive Business Intelligence
 !(https://drive.google.com/file/d/1MIS2gFnH8Ow3N9POwrSwAlLwIsjf9hsd/view?usp=sharing)
 
 ### Order Analysis
-![Sales Performance](Screenshots/sales-performance.png)
+![Sales Performance](order-analysis.png.png)
 
 ### Sales Performance Analysis
 ![Geographic Analysis](Screenshots/geographic-analysis.png)
