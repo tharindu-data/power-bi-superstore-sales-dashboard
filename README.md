@@ -18,7 +18,6 @@ The objective of this project is to develop an interactive Business Intelligence
 
 
 
-
 ### Dashboard Overview
 ![Dashboard Overview](dashboard-overview.png)
 
