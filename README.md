@@ -28,8 +28,6 @@ The objective of this project is to develop an interactive Business Intelligence
 ### Sales Performance Analysis
 ![Sales Performance Analysis](sales-performance.png)
 
-New
-![Demo Video](Video.mp4)
 
 ## 🔍 Key Business Insights
 
