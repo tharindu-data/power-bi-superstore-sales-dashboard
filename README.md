@@ -101,7 +101,7 @@ Data Analyst Assistant | Power BI | Python | Business Intelligence | Data Analyt
 
 - **GitHub:** https://github.com/tharindu-data
 - **Portfolio:** https://tharindu-data.github.io
-- **LinkedIn:** linkedin.com/in/tharindu-shyaman
+- **LinkedIn:** https://www.linkedin.com/in/tharindu-shyaman
 - **Email:** tharindushyaman1999@gmail.com
 
 ---
