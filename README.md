@@ -92,13 +92,6 @@ power-bi-superstore-sales-dashboard/
 └── README.md
 ```
 
-## 🚀 How to Explore the Project
-
-1. Clone or download this repository.
-2. Download and install Microsoft Power BI Desktop.
-3. Open the `.pbix` file from the Dashboard folder.
-4. If required, update the dataset source path in Power Query.
-5. Refresh the data and explore the interactive dashboard.
 
 ## 👨‍💻 About the Author
 
