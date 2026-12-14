@@ -10,9 +10,9 @@ The objective of this project is to develop an interactive Business Intelligence
 
 ### Dashboard Pages
 
-- **Page 1 – Sales Overview:** Overall sales and order performance, KPI monitoring, and sales trends.
-- **Page 2 – Regional & State Analysis:** Regional comparisons, state-level performance, and sales distribution.
-- **Page 3 – Geographic Analysis:** City-level sales performance and location-based trends.
+- **Page 1 – Dashboard Overview:** Overall sales and order performance, KPI monitoring, and sales trends.
+- **Page 2 – Order Analysis:** Regional comparisons, state-level performance, and sales distribution.
+- **Page 3 – Sales Performance Analysis:** City-level sales performance and location-based trends.
 
 ## 📸 Dashboard Preview
 
